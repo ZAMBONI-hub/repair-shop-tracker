@@ -1,0 +1,20 @@
+## Игнорировать выходные данные сборки
+bin/
+obj/
+
+## Файлы Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+## Rider
+.idea/
+
+## Данные пользователя программы
+repairs.json
+
+## Системные файлы
+Thumbs.db
+.DS_Store
