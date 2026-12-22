@@ -50,3 +50,29 @@ C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\r
 C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairSh.0239BF4F.Up2Date
 C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe
 C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.pdb
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe.config
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe.manifest
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.application
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.pdb
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\Newtonsoft.Json.dll
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\bin\Debug\Newtonsoft.Json.xml
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.AssemblyReference.cache
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\EditWindow.baml
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\MainWindow.baml
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\EditWindow.g.cs
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\MainWindow.g.cs
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\App.g.cs
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf_MarkupCompile.cache
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf_MarkupCompile.lref
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\App.baml
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.g.resources
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.Properties.Resources.resources
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.GenerateResource.cache
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.CoreCompileInputs.cache
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe.manifest
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.application
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairSh.0239BF4F.Up2Date
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe
+D:\Projects\repair-shop-tracker\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.pdb
