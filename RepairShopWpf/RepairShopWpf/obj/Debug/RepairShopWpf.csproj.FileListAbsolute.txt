@@ -1,0 +1,52 @@
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe.config
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.pdb
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\Newtonsoft.Json.dll
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\Newtonsoft.Json.xml
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.AssemblyReference.cache
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\EditWindow.baml
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\MainWindow.baml
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\EditWindow.g.cs
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\MainWindow.g.cs
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\App.g.cs
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf_MarkupCompile.cache
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.g.resources
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.Properties.Resources.resources
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.GenerateResource.cache
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.CoreCompileInputs.cache
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairSh.0239BF4F.Up2Date
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.pdb
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf_MarkupCompile.lref
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\App.baml
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe.manifest
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.application
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe.manifest
+C:\Users\ShlyatsinVV\source\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.application
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe.config
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe.manifest
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.application
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.exe
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\RepairShopWpf.pdb
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\Newtonsoft.Json.dll
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\bin\Debug\Newtonsoft.Json.xml
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.AssemblyReference.cache
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\EditWindow.baml
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\MainWindow.baml
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\EditWindow.g.cs
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\MainWindow.g.cs
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\App.g.cs
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf_MarkupCompile.cache
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf_MarkupCompile.lref
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\App.baml
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.g.resources
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.Properties.Resources.resources
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.GenerateResource.cache
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.csproj.CoreCompileInputs.cache
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe.manifest
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.application
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairSh.0239BF4F.Up2Date
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.exe
+C:\Users\zambo_8\OneDrive\Рабочий стол\учеба\vedenie prof deat\repos\RepairShopWpf\RepairShopWpf\obj\Debug\RepairShopWpf.pdb

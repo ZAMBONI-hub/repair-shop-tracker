@@ -1,0 +1,69 @@
+﻿<!-- Окно добавления/редактирования заявки -->
+<Window x:Class="RepairShopWpf.EditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Заявка" Height="620" Width="440"
+        WindowStartupLocation="CenterOwner" Background="#F4F6FA">
+
+    <!-- Скролл, если окно маленькое -->
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <!-- Белая карточка формы -->
+        <Border Background="White" CornerRadius="10"
+                BorderBrush="#D9DFE8" BorderThickness="1"
+                Padding="20" Margin="15">
+            <StackPanel>
+                <!-- Заголовок (номер заявки или "Новая") -->
+                <TextBlock x:Name="TitleText" FontSize="18" FontWeight="Bold"
+                           Foreground="#2D6CDF" Margin="0,0,0,14"/>
+
+                <!-- Поле: тип техники -->
+                <TextBlock Text="Тип техники" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="TypeBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: модель -->
+                <TextBlock Text="Модель" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="ModelBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: серийный номер -->
+                <TextBlock Text="Серийный номер" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="SerialBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: неисправность -->
+                <TextBlock Text="Описание неисправности" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="ProblemBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: ФИО клиента -->
+                <TextBlock Text="ФИО клиента" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="ClientBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: телефон -->
+                <TextBlock Text="Телефон" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="PhoneBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: исполнитель -->
+                <TextBlock Text="Исполнитель (мастер)" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="MasterBox" Margin="0,0,0,8"/>
+
+                <!-- Список статусов -->
+                <TextBlock Text="Статус" Style="{StaticResource LabelStyle}"/>
+                <ComboBox x:Name="StatusBox" Margin="0,0,0,8" Padding="8,6"/>
+
+                <!-- Поле: стоимость -->
+                <TextBlock Text="Стоимость" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="PriceBox" Margin="0,0,0,8"/>
+
+                <!-- Поле: комментарий -->
+                <TextBlock Text="Комментарий мастера" Style="{StaticResource LabelStyle}"/>
+                <TextBox x:Name="CommentBox" Margin="0,0,0,16"/>
+
+                <!-- Кнопки: сохранить и отмена -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Content="💾 Сохранить" Style="{StaticResource SuccessButton}"
+                            Width="130" Margin="0,0,10,0" Click="Save_Click"/>
+                    <Button Content="Отмена" Style="{StaticResource NeutralButton}"
+                            Width="90" IsCancel="True"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </ScrollViewer>
+</Window>

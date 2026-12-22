@@ -1,0 +1,144 @@
+﻿<!-- Главное окно приложения -->
+<Window x:Class="RepairShopWpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Сервисный центр — учёт техники" Height="650" Width="1150"
+        WindowStartupLocation="CenterScreen"
+        Background="#F4F6FA">
+
+    <!-- Сетка: шапка / панель кнопок / таблица / статистика -->
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <!-- Шапка -->
+            <RowDefinition Height="Auto"/>
+            <!-- Панель поиска и кнопок -->
+            <RowDefinition Height="Auto"/>
+            <!-- Таблица -->
+            <RowDefinition Height="*"/>
+            <!-- Статистика -->
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- ===== ШАПКА: заголовок + счётчик заявок ===== -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,14">
+            <!-- Название приложения -->
+            <TextBlock Text="🔧 Сервисный центр" FontSize="22" FontWeight="Bold"
+                       Foreground="#2D6CDF" VerticalAlignment="Center"/>
+            <!-- Бейдж с количеством заявок -->
+            <Border Background="#2D6CDF" CornerRadius="10" Padding="10,3"
+                    Margin="12,0,0,0" VerticalAlignment="Center">
+                <TextBlock x:Name="CountBadge" Text="0" Foreground="White"
+                           FontWeight="Bold" FontSize="14"/>
+            </Border>
+        </StackPanel>
+
+        <!-- ===== ПАНЕЛЬ ПОИСКА И КНОПОК ===== -->
+        <Border Grid.Row="1" Background="White" CornerRadius="8"
+                BorderBrush="#D9DFE8" BorderThickness="1"
+                Padding="10" Margin="0,0,0,12">
+            <StackPanel Orientation="Horizontal">
+                <!-- Поле поиска с подсказкой -->
+                <Grid Width="280">
+                    <!-- Подсказка (видна, когда поле пустое) -->
+                    <TextBlock Text="🔍 Поиск: клиент, модель, серийник, мастер..."
+                               Foreground="#999999" VerticalAlignment="Center"
+                               Margin="8,0" IsHitTestVisible="False">
+                        <TextBlock.Style>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                                <Style.Triggers>
+                                    <!-- Показываем подсказку только при пустом поле -->
+                                    <DataTrigger Binding="{Binding Text, ElementName=SearchBox}" Value="">
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </TextBlock.Style>
+                    </TextBlock>
+                    <!-- Само поле поиска -->
+                    <TextBox x:Name="SearchBox" Background="Transparent" BorderThickness="0"
+                             VerticalContentAlignment="Center" KeyDown="SearchBox_KeyDown"/>
+                </Grid>
+
+                <!-- Кнопки поиска -->
+                <Button Content="Найти" Width="80" Style="{StaticResource PrimaryButton}"
+                        Margin="10,0,5,0" Click="Search_Click"/>
+                <Button Content="Сброс" Width="70" Style="{StaticResource NeutralButton}"
+                        Margin="0,0,20,0" Click="Reset_Click"/>
+
+                <!-- Кнопки операций -->
+                <Button Content="＋ Добавить" Style="{StaticResource SuccessButton}"
+                        Padding="14,8" Margin="0,0,6,0" Click="Add_Click"/>
+                <Button Content="✎ Редактировать" Style="{StaticResource PrimaryButton}"
+                        Padding="14,8" Margin="0,0,6,0" Click="Edit_Click"/>
+                <Button Content="⇄ Статус" Style="{StaticResource PrimaryButton}"
+                        Padding="14,8" Margin="0,0,6,0" Click="Status_Click"/>
+                <Button Content="🗑 Удалить" Style="{StaticResource DangerButton}"
+                        Padding="14,8" Margin="0,0,6,0" Click="Delete_Click"/>
+                <Button Content="🗑🗑 Все" Style="{StaticResource DangerButton}"
+                        Padding="14,8" Click="DeleteAll_Click"/>
+            </StackPanel>
+        </Border>
+
+        <!-- ===== ТАБЛИЦА ЗАЯВОК ===== -->
+        <Border Grid.Row="2" Background="White" CornerRadius="8"
+                BorderBrush="#D9DFE8" BorderThickness="1" Padding="4">
+            <DataGrid x:Name="ItemsGrid"
+                      AutoGenerateColumns="False" IsReadOnly="True"
+                      SelectionMode="Single" SelectionUnit="FullRow"
+                      Background="Transparent" BorderThickness="0"
+                      RowBackground="#FFFFFF" AlternatingRowBackground="#F2F6FC"
+                      GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#E8ECF3"
+                      HeadersVisibility="Column"
+                      MouseDoubleClick="ItemsGrid_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <!-- № — жирный, по центру -->
+                    <DataGridTextColumn Header="№" Binding="{Binding Id}" Width="40">
+                        <DataGridTextColumn.ElementStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="FontWeight" Value="Bold"/>
+                                <Setter Property="HorizontalAlignment" Value="Center"/>
+                            </Style>
+                        </DataGridTextColumn.ElementStyle>
+                    </DataGridTextColumn>
+                    <!-- Остальные текстовые колонки -->
+                    <DataGridTextColumn Header="Тип" Binding="{Binding DeviceType}" Width="110"/>
+                    <DataGridTextColumn Header="Модель" Binding="{Binding Model}" Width="150"/>
+                    <DataGridTextColumn Header="Серийник" Binding="{Binding SerialNumber}" Width="105"/>
+                    <DataGridTextColumn Header="Неисправность" Binding="{Binding Problem}" Width="150"/>
+                    <DataGridTextColumn Header="Клиент" Binding="{Binding ClientName}" Width="150"/>
+                    <DataGridTextColumn Header="Телефон" Binding="{Binding ClientPhone}" Width="115"/>
+                    <DataGridTextColumn Header="Исполнитель" Binding="{Binding Master}" Width="110"/>
+                    <!-- Статус — цветной бейдж через конвертер -->
+                    <DataGridTemplateColumn Header="Статус" Width="95">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Border Background="{Binding Status, Converter={StaticResource StatusBrushConverter}}"
+                                        Padding="6,2" CornerRadius="8"
+                                        HorizontalAlignment="Left" Margin="2">
+                                    <TextBlock Text="{Binding Status}" Foreground="White" FontSize="11"/>
+                                </Border>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                    <!-- Цена — выровнена вправо -->
+                    <DataGridTextColumn Header="Цена" Binding="{Binding Price, StringFormat={}{0:N0}}" Width="75">
+                        <DataGridTextColumn.ElementStyle>
+                            <Style TargetType="TextBlock">
+                                <Setter Property="HorizontalAlignment" Value="Right"/>
+                            </Style>
+                        </DataGridTextColumn.ElementStyle>
+                    </DataGridTextColumn>
+                    <DataGridTextColumn Header="Дата" Binding="{Binding AcceptDate, StringFormat=dd.MM.yyyy}" Width="85"/>
+                    <DataGridTextColumn Header="Комментарий" Binding="{Binding Comment}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+
+        <!-- ===== СТАТИСТИКА (тёмная плашка внизу) ===== -->
+        <Border Grid.Row="3" Background="#2D3E50" CornerRadius="8"
+                Padding="12,8" Margin="0,12,0,0">
+            <TextBlock x:Name="StatsText" Foreground="#E8ECF3" FontSize="13" TextWrapping="Wrap"/>
+        </Border>
+    </Grid>
+</Window>

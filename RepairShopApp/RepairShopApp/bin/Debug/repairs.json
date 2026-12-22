@@ -1,0 +1,30 @@
+[
+  {
+    "Id": 1,
+    "DeviceType": "аы",
+    "Model": "аф",
+    "SerialNumber": "афа",
+    "Problem": "12",
+    "ClientName": "афа",
+    "ClientPhone": "433",
+    "Master": "игорь",
+    "AcceptDate": "2026-12-22T10:10:05",
+    "Status": "Принята",
+    "Price": 134.0,
+    "Comment": ""
+  },
+  {
+    "Id": 2,
+    "DeviceType": "вфва",
+    "Model": "фавфа",
+    "SerialNumber": "фавфа",
+    "Problem": "афаф",
+    "ClientName": "фаф",
+    "ClientPhone": "988768",
+    "Master": "игорь",
+    "AcceptDate": "2026-12-22T10:11:27",
+    "Status": "Принята",
+    "Price": 12312.0,
+    "Comment": ""
+  }
+]

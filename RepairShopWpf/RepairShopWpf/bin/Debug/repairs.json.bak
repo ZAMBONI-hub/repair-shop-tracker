@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 3,
+    "DeviceType": "монитор",
+    "Model": "asus",
+    "SerialNumber": "113134",
+    "Problem": "не запускается ПК",
+    "ClientName": "иванов",
+    "ClientPhone": "8987",
+    "Master": "иван",
+    "AcceptDate": "2026-12-22T11:52:48",
+    "Status": "Готова",
+    "Price": 123.0,
+    "Comment": "разбита матрица"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\repos\\RepairShopApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{009FE555-F248-4396-A058-D44F22CD77C8}|RepairShopApp\\RepairShopApp.csproj|e:\\repos\\repairshopapp\\repairshopapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{009FE555-F248-4396-A058-D44F22CD77C8}|RepairShopApp\\RepairShopApp.csproj|solutionrelative:repairshopapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\repos\\RepairShopApp\\RepairShopApp\\Program.cs",
+              "RelativeDocumentMoniker": "RepairShopApp\\Program.cs",
+              "ToolTip": "E:\\repos\\RepairShopApp\\RepairShopApp\\Program.cs",
+              "RelativeToolTip": "RepairShopApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T01:07:24.779Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

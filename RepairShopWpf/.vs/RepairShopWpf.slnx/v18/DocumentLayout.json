@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\statustobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\statustobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\editwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\editwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\editwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\editwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\repairrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\repairrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\repairshopwpf\\repairitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C602D97-86F7-4DC8-B31A-55DD922A36C8}|RepairShopWpf\\RepairShopWpf.csproj|solutionrelative:repairshopwpf\\repairitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RepairShopWpf\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\MainWindow.xaml.cs",
+              "RelativeToolTip": "RepairShopWpf\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAswNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T03:21:44.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RepairRepository.cs",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\RepairRepository.cs",
+              "RelativeDocumentMoniker": "RepairShopWpf\\RepairRepository.cs",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\RepairRepository.cs",
+              "RelativeToolTip": "RepairShopWpf\\RepairRepository.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswJUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T03:20:06.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RepairItem.cs",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\RepairItem.cs",
+              "RelativeDocumentMoniker": "RepairShopWpf\\RepairItem.cs",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\RepairItem.cs",
+              "RelativeToolTip": "RepairShopWpf\\RepairItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T03:19:37.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\EditWindow.xaml",
+              "RelativeDocumentMoniker": "RepairShopWpf\\EditWindow.xaml",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\EditWindow.xaml",
+              "RelativeToolTip": "RepairShopWpf\\EditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T03:13:58.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatusToBrushConverter.cs",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\StatusToBrushConverter.cs",
+              "RelativeDocumentMoniker": "RepairShopWpf\\StatusToBrushConverter.cs",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\StatusToBrushConverter.cs",
+              "RelativeToolTip": "RepairShopWpf\\StatusToBrushConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T03:11:39.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\App.xaml",
+              "RelativeDocumentMoniker": "RepairShopWpf\\App.xaml",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\App.xaml",
+              "RelativeToolTip": "RepairShopWpf\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T03:07:53.127Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\EditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RepairShopWpf\\EditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\EditWindow.xaml.cs",
+              "RelativeToolTip": "RepairShopWpf\\EditWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswDYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T03:22:21.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RepairShopWpf\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\zambo_8\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\vedenie prof deat\\repos\\RepairShopWpf\\RepairShopWpf\\MainWindow.xaml",
+              "RelativeToolTip": "RepairShopWpf\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T03:10:33.878Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
