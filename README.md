@@ -46,9 +46,9 @@
 
 ```
 RepairShopApp/
-├── ConsoleApp/        # консольная версия (Program.cs, RepairItem.cs, RepairRepository.cs)
-├── WpfApp/            # графическая версия (XAML-окна, ViewModel)
-├── docs/              # UML-диаграммы, архитектура (draw.io / PlantUML)
+├── ConsoleApp/        # консольная версия (Program.cs, RepairShopApp)
+├── WpfApp/            # графическая версия (installer, RepairShopWpf, RepairShopWpf.csproj)
+├── docs/              # UML-диаграммы, архитектура 
 │   ├── architecture.md
 │   └── uml/           # диаграммы
 ├── README.md
