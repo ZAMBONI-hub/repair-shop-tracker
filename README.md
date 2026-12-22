@@ -90,17 +90,6 @@ RepairShopApp/
 <img width="1146" height="633" alt="image" src="https://github.com/user-attachments/assets/6b52f10c-791a-4ac1-bb5f-86fe74e7ae61" />
 создание заявки 
 <img width="1126" height="621" alt="image" src="https://github.com/user-attachments/assets/85b58546-0fea-4542-95dc-67fca52a6c2c" />
-
-
-
-
-
-
-
-
-
-
-
 главное меню wpf
 <img width="1152" height="631" alt="image" src="https://github.com/user-attachments/assets/6a7b1120-5e9e-4ac3-8b29-8196fba58d71" />
 создание заявки 
