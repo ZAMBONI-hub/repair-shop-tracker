@@ -79,6 +79,8 @@ RepairShopApp/
 * Платформа: .NET Framework / .NET
 * UI: консоль + WPF
 * Хранение данных: JSON (Newtonsoft.Json), без СУБД
+* 
+<img width="1152" height="631" alt="image" src="https://github.com/user-attachments/assets/6a7b1120-5e9e-4ac3-8b29-8196fba58d71" />
 
 ## 9\. Автор
 
